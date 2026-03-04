@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio Multimedia - eje-pms-04</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        th, td { border: 1px solid #ccc; padding: 15px; text-align: center; vertical-align: top; }
+        .portada { background-color: #f4f4f4; }
+        .texto-imagen { text-align: justify; font-size: 0.9em; padding: 10px; }
+    </style>
+</head>
+<body>
+
+    <table class="portada">
+        <tr>
+            <td>
+                <h1>Trabajo: Práctica de Multimedia en HTML5</h1>
+                <p><strong>Alumno:</strong> Luis Eduardo Carrillo Jaime</p>
+                <p><strong>Materia:</strong> Tecnologías para el Desarrollo de Aplicaciones Web</p>
+                <p><strong>Profesor:</strong> Efraín Arredondo Morales</p>
+                <p><strong>Fecha:</strong> 3 de marzo de 2026</p>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Videos</h2>
+    <table>
+        <tr>
+            <td>
+                <p>Video 320x190 con controles</p>
+                <video width="320" height="190" controls>
+                    <source src="videohtml.mp4" type="video/mp4">
+                    <source src="videohtml.ogg" type="video/ogg">
+                    Tu navegador no soporta video.
+                </video>
+            </td>
+            <td>
+                <p>Video con reproducción automática</p>
+                <video width="320" height="190" controls autoplay muted>
+                    <source src="videohtml.mp4" type="video/mp4">
+                    Tu navegador no soporta video.
+                </video>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <p>Video con repetición infinita</p>
+                <video width="320" height="190" controls loop>
+                    <source src="videohtml.mp4" type="video/mp4">
+                    Tu navegador no soporta video.
+                </video>
+            </td>
+            <td>
+                <p>Video con Poster</p>
+                <video width="320" height="190" controls poster="posterimage.jpg">
+                    <source src="videohtml.mp4" type="video/mp4">
+                    Tu navegador no soporta video.
+                </video>
+            </td>
+        </tr>
+    </table>
+
+    <h2>Audio</h2>
+    <table>
+        <tr>
+            <td>
+                <p>Audio con controles y múltiples fuentes</p>
+                <audio controls>
+                    <source src="173pedrounmesnodejs.mp3" type="audio/mpeg">
+                    <source src="audio.ogg" type="audio/ogg">
+                    Tu navegador no soporta audio.
+                </audio>
+            </td>
+            <td>
+                <p>Audio en silencio</p>
+                <audio controls muted>
+                    <source src="173pedrounmesnodejs.mp3" type="audio/mpeg">
+                </audio>
+            </td>
+        </tr>
+    </table>
+
+    <h2>Imágenes</h2>
+    <table>
+        <tr>
+            <td>
+                <h3>1. Escudo de la UPIIZ</h3>
+                <img src="upiiz_logo.png" alt="Logo de la UPIIZ" title="Escudo de la UPIIZ" width="auto" height="auto">
+                <div class="texto-imagen">
+                    <p><strong>ENGRANE DE PLATA</strong> representa las ingenierías. <strong>LA RAMA VERDE</strong> hace mención de como la UPIIZ tiene la ferviente convicción de que las ingenierías siempre estarán en la búsqueda continua del bienestar ambiental a la par de lo social y económico para una mejor calidad de vida. <strong>LAS ESPIGAS DORADAS</strong> simbolizan la abundancia en los conocimientos... <strong>LA CADENA DE BITS</strong> en código binario aparece codificando la fecha de creación: 01 de octubre de 2009 (01/10/09).</p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <h3>2. Escudo del IPN</h3>
+                <img src="ipn_logo.png" alt="Escudo IPN" width="500">
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+    <section>
+        <td>
+              <a href="https://html5up.net">html5up - hyperspace</a>
+        </td>
+        <p>¡Bienvenido a Hyperspace!</p> 
+        <p>Somos un equipo apasionado de desarrolladores de software que crea soluciones innovadoras para la industria.</p>
+        <p>"Nuestra misión es innovar y liderar el desarrollo de soluciones tecnológicas sofisticadas, ofreciendo productos y servicios de software de alta calidad que satisfagan y superen las expectativas de nuestros clientes. Nos comprometemos a impulsar el crecimiento y el éxito de nuestros clientes a través de la tecnología, manteniendo un compromiso inquebrantable con la excelencia, la sostenibilidad y la integridad en todo lo que hacemos."</p>
+        <p>"Impulsamos la innovación y la eficiencia en el desarrollo de software mediante la implementación de metodologías ágiles. Nos comprometemos a adoptar prácticas ágiles en todos nuestros proyectos, lo que nos permite responder de manera rápida y flexible a los cambios en los requisitos del cliente y en el entorno empresarial. Nos especializamos en metodologías ágiles como Scrum, Kanban y Extreme Programming, las cuales fomentan la colaboración, la transparencia y la entrega continua de valor. Al utilizar estas metodologías, estamos dedicados a garantizar la entrega oportuna de productos de alta calidad que superen las expectativas de nuestros clientes y se adapten a sus necesidades en constante evolución."</p>
+        <p>"Cultivamos y mantenemos una relación estrecha y colaborativa con nuestros clientes en cada etapa de nuestro proceso de trabajo. Nos comprometemos a escuchar activamente las necesidades y deseos de nuestros clientes, comprendiendo sus objetivos y desafíos únicos. A través de una comunicación abierta y transparente, nos esforzamos por construir relaciones sólidas y duraderas basadas en la confianza, la integridad y el respeto mutuo. Estamos dedicados a trabajar en estrecha colaboración con nuestros clientes, actuando como socios de confianza y brindando soluciones personalizadas que impulsen su éxito y crecimiento continuo."</p>
+        <p>"Nos mantenemos a la vanguardia de la tecnología al utilizar tecnologías de punta en todos nuestros proyectos. Nos comprometemos a explorar constantemente nuevas herramientas, frameworks y plataformas para asegurarnos de que nuestras soluciones sean innovadoras, eficientes y escalables. Con un enfoque en la investigación y el desarrollo, nos esforzamos por implementar las últimas tecnologías emergentes en el desarrollo de software, asegurando que nuestros clientes se beneficien de soluciones que estén a la altura de los estándares más altos de la industria. Estamos dedicados a aprovechar al máximo las tecnologías de punta para proporcionar a nuestros clientes soluciones que impulsen su éxito en el mercado digital actual en constante evolución."</p>
+        <p>En Hyperspace, nos dedicamos apasionadamente a brindar soluciones de software innovadoras y personalizadas que transforman ideas en realidades digitales. Con un enfoque centrado en el cliente y un compromiso inquebrantable con la excelencia técnica, nos esforzamos por superar las expectativas en cada proyecto que emprendemos. Desde el desarrollo de aplicaciones web y móviles hasta la implementación de soluciones en la nube y la seguridad informática, nuestro equipo de expertos trabaja incansablemente para ofrecer resultados que impulsen el éxito y el crecimiento de nuestros clientes en el mundo digital en constante evolución. Con un enfoque en la colaboración, la innovación y la calidad, estamos aquí para ser su socio confiable en el viaje hacia el logro de sus objetivos tecnológicos y empresariales.</p>
+        <p>"Proporcionamos soluciones innovadoras y personalizadas en el ámbito del desarrollo web, comprometiéndonos a transformar las visiones de nuestros clientes en realidades impactantes. Nos especializamos en crear experiencias digitales atractivas, funcionales y optimizadas, diseñadas para satisfacer las necesidades específicas de cada proyecto. A través del uso de tecnologías de vanguardia y prácticas de desarrollo ágil, nos dedicamos a entregar productos y servicios web de la más alta calidad, garantizando el éxito y el crecimiento sostenible de nuestros clientes en el entorno digital."</p>
+        <p>"Nos consolidamos como líderes indiscutibles en el ámbito de la seguridad informática, proporcionando soluciones avanzadas y personalizadas que protegen la integridad, confidencialidad y disponibilidad de la información de nuestros clientes. Como expertos en seguridad, nos comprometemos a implementar estrategias de defensa de vanguardia, auditorías exhaustivas y sistemas de respuesta a incidentes robustos, garantizando así un entorno digital seguro y resiliente. A través de la constante innovación y la aplicación de las mejores prácticas del sector, nos dedicamos a empoderar a nuestros clientes para que operen con confianza en el cada vez más complejo panorama de amenazas cibernéticas."</p>
+        <p>Destacamos como expertos en soluciones de servicios en la nube, ofreciendo a nuestros clientes estrategias de implementación personalizadas, escalables y seguras que impulsan la transformación digital y el crecimiento empresarial. Nos especializamos en la integración, gestión y optimización de infraestructuras en la nube, aplicando nuestra profunda expertise para asegurar que las operaciones de nuestros clientes sean más eficientes, resilientes y competitivas en el mercado global. Comprometidos con la innovación y la excelencia, nos dedicamos a explorar y adoptar las últimas tecnologías en la nube, garantizando así que nuestros clientes estén siempre a la vanguardia de la transformación tecnológica."</p>
+        <p>"Somos reconocidos como expertos insuperables en el desarrollo de soluciones de software de escritorio, ofreciendo aplicaciones personalizadas que se destacan por su robustez, eficiencia y adaptabilidad a las necesidades específicas de cada cliente. Nos especializamos en crear sistemas de escritorio que no solo cumplen con las expectativas funcionales y de rendimiento, sino que también ofrecen interfaces de usuario intuitivas y experiencias de usuario enriquecedoras. A través del dominio de las tecnologías más avanzadas y las mejores prácticas de desarrollo, nos comprometemos a entregar soluciones de software que potencien los procesos de negocio de nuestros clientes, aumenten su productividad y les proporcionen una ventaja competitiva sostenible en su sector."</p>
+        <p>"Nuestra misión es fortalecer y expandir nuestra posición en el mercado a través del establecimiento de alianzas estratégicas con líderes de la industria y empresas innovadoras. Creemos firmemente en el poder de la colaboración para ofrecer soluciones integrales, avanzadas y competitivas a nuestros clientes. Nos comprometemos a trabajar mano a mano con nuestros socios para combinar conocimientos, recursos y tecnologías, garantizando así servicios y productos de la más alta calidad que respondan efectivamente a los desafíos y oportunidades del entorno digital actual. A través de estas alianzas estratégicas, nos dedicamos a ampliar nuestro alcance, enriquecer nuestras ofertas y acelerar el éxito y la satisfacción de nuestros clientes, marcando la diferencia en el panorama tecnológico."</p>
+        <p>"Ofrecemos a nuestros clientes un servicio excepcional que supere todas las expectativas. Nos comprometemos a brindar un servicio de diamante, caracterizado por la excelencia, la atención personalizada y el compromiso inquebrantable con la satisfacción del cliente. Nos esforzamos por superar continuamente los estándares de la industria al proporcionar soluciones y servicios que no solo cumplen, sino que también exceden las necesidades y deseos de nuestros clientes. A través de una comunicación clara, un enfoque proactivo y un servicio impecable en cada interacción, estamos dedicados a construir relaciones sólidas y duraderas con nuestros clientes, convirtiéndonos en su socio confiable en el camino hacia el éxito."</p>
+        <p>¡Gracias por considerar Hyperspace como su socio tecnológico! En un mundo cada vez más digital, entendemos la importancia de contar con soluciones tecnológicas confiables y eficientes para impulsar el éxito de su negocio. Ya sea que esté buscando desarrollar una aplicación móvil, optimizar sus operaciones en la nube o fortalecer la seguridad de su infraestructura informática, estamos aquí para ayudarlo. Nuestro equipo de expertos en tecnología está listo para colaborar estrechamente con usted para comprender sus necesidades específicas y ofrecer soluciones a medida que impulsen su crecimiento y éxito empresarial. No importa el tamaño o la complejidad de su proyecto, estamos comprometidos a proporcionarle un servicio excepcional y resultados sobresalientes. ¡Contáctenos hoy mismo y dé el primer paso hacia una colaboración exitosa!</p>
+
+    </section>
+
+</body>
+</html>
